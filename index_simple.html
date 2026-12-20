@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЕГЭ Информатика — задание 7</title>
+<style>
+body {
+    background-color: #eeeeee;
+    color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.5;
+}
+.wrap {
+    width: 90%;
+    max-width: 950px;
+    margin: 0 auto;
+}
+header {
+    background-color: #dddddd;
+    border-bottom: 1px solid #999999;
+}
+.nav {
+    padding: 15px 0;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.logo span {
+    color: blue;
+}
+nav a {
+    color: blue;
+    margin-right: 15px;
+    font-size: 15px;
+}
+.hero {
+    background-color: #e2e8f5;
+    padding: 30px 0;
+}
+.eyebrow {
+    font-size: 14px;
+}
+.hero h1 {
+    font-size: 32px;
+    margin: 10px 0;
+}
+.hero p {
+    max-width: 650px;
+}
+.btn {
+    display: inline-block;
+    background-color: #4169a1;
+    color: white;
+    padding: 8px 13px;
+    text-decoration: none;
+}
+.meta {
+    margin-top: 15px;
+}
+.pill {
+    display: inline-block;
+    background-color: white;
+    border: 1px solid #bbbbbb;
+    padding: 4px 8px;
+    margin: 4px;
+}
+.section {
+    padding: 30px 0;
+}
+.section h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+.lead, .muted {
+    color: #555555;
+}
+.grid, .two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+.card, .example, .calc {
+    background-color: white;
+    border: 1px solid #bbbbbb;
+    padding: 15px;
+    margin-top: 10px;
+}
+.card h3, .example h3 {
+    margin-top: 5px;
+}
+.num {
+    font-weight: bold;
+    color: blue;
+}
+.formula {
+    background-color: #eeeeff;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.note {
+    background-color: #ffffdd;
+    border: 1px solid #cccc99;
+    padding: 10px;
+    margin-top: 12px;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+.table th, .table td {
+    border: 1px solid #bbbbbb;
+    padding: 8px;
+    text-align: left;
+}
+.table th {
+    background-color: #dddddd;
+}
+.steps {
+    padding-left: 25px;
+}
+.calc label {
+    display: block;
+    margin-top: 10px;
+}
+.calc input, .calc select {
+    display: block;
+    width: 95%;
+    padding: 7px;
+    margin-top: 4px;
+}
+button {
+    background-color: #4169a1;
+    color: white;
+    border: 1px solid #304f7a;
+    padding: 8px 12px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.quiz-option {
+    display: block;
+    background-color: #eeeeee;
+    color: black;
+    width: 100%;
+    text-align: left;
+}
+.result {
+    background-color: #e5f3e5;
+    border: 1px solid #9cbd9c;
+    padding: 10px;
+    margin-top: 10px;
+    min-height: 25px;
+}
+.feedback {
+    margin-top: 10px;
+    font-weight: bold;
+}
+.footer {
+    background-color: #dddddd;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+.footer a {
+    color: blue;
+}
+@media (max-width: 650px) {
+    .grid, .two {
+        grid-template-columns: 1fr;
+    }
+    nav a {
+        display: inline-block;
+        margin: 5px 8px 5px 0;
+    }
+    .hero h1 {
+        font-size: 27px;
+    }
+}
+</style></head>
+<body>
+<header><div class="wrap nav"><div class="logo">ИНФО<span>·</span>7</div><nav><a href="#about">О задании</a><a href="#theory">Теория</a><a href="#examples">Примеры</a><a href="#practice">Практика</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">Мой проект по информатике</div><h1>Задание №7 по информатике</h1><p>На этом сайте собрана информация о том, как решать задание номер 7 ЕГЭ по информатике.</p><a class="btn" href="#theory">Начать изучение →</a><div class="meta"><span class="pill">1 первичный балл</span><span class="pill">Теория + практика</span><span class="pill">Подготовка к ЕГЭ-2026</span></div></div></section>
+<section class="section" id="about"><div class="wrap"><h2>Что проверяет задание?</h2><p class="lead">По материалам ФИПИ, задание связано с определением объёма памяти, необходимого для хранения графической и звуковой информации.</p><div class="grid"><article class="card"><div class="num">01</div><h3>Графика</h3><p>Размер изображения, количество пикселей и глубина цвета.</p></article><article class="card"><div class="num">02</div><h3>Звук</h3><p>Частота дискретизации, разрядность, число каналов и длительность.</p></article><article class="card"><div class="num">03</div><h3>Единицы измерения</h3><p>Перевод битов в байты, килобайты и мегабайты.</p></article></div></div></section>
+<section class="section" id="theory" style="background:#fff"><div class="wrap"><h2>Теория и формулы</h2><p class="lead">Сначала определи тип информации, затем подставь данные в нужную формулу.</p><div class="two"><article class="card"><h3>🖼️ Объём изображения</h3><div class="formula">I = X × Y × i</div><p><b>X</b> — ширина в пикселях;<br><b>Y</b> — высота в пикселях;<br><b>i</b> — глубина цвета (бит на пиксель).</p><p class="muted" style="margin-top:12px">Если дана палитра из N цветов: i = ⌈log₂ N⌉.</p></article><article class="card"><h3>🎧 Объём звука</h3><div class="formula">I = f × b × c × t</div><p><b>f</b> — частота (Гц);<br><b>b</b> — разрядность (бит);<br><b>c</b> — количество каналов;<br><b>t</b> — время (сек).</p><p class="muted" style="margin-top:12px">Моно — 1 канал, стерео — 2 канала.</p></article></div><div class="card" style="margin-top:18px"><h3>Перевод единиц</h3><table class="table"><tr><th>Единица</th><th>Сколько в предыдущей</th></tr><tr><td>1 байт (Б)</td><td>8 бит</td></tr><tr><td>1 Кбайт</td><td>1024 байта</td></tr><tr><td>1 Мбайт</td><td>1024 Кбайта</td></tr><tr><td>1 Гбайт</td><td>1024 Мбайта</td></tr></table></div><div class="note" style="margin-top:18px"><b>Важно:</b> если в условии указаны кГц, переведи их в Гц (умножь на 1000), а минуты — в секунды (умножь на 60). Объём сначала удобно считать в битах.</div></div></section>
+<section class="section" id="examples"><div class="wrap"><h2>Примеры с решениями</h2><p class="lead">Разберём два распространённых типа задач.</p><div class="example"><strong>Пример 1. Растровое изображение</strong><p>Изображение имеет размер 800 × 600 пикселей. Каждый пиксель кодируется 24 битами. Найдите объём изображения в байтах без учёта сжатия.</p><ol class="steps"><li>Количество пикселей: 800 × 600 = 480 000.</li><li>Объём в битах: 480 000 × 24 = 11 520 000 бит.</li><li>Переводим в байты: 11 520 000 ÷ 8 = <b>1 440 000 байт</b>.</li></ol><div class="note">Ответ: <b>1440000</b>.</div></div><div class="example"><strong>Пример 2. Звуковая запись</strong><p>Запись длится 10 секунд, частота дискретизации — 44 100 Гц, разрядность — 16 бит, звук стереофонический. Найдите объём в байтах без сжатия.</p><ol class="steps"><li>Стерео — это 2 канала.</li><li>Объём в битах: 44 100 × 16 × 2 × 10 = 14 112 000 бит.</li><li>Переводим в байты: 14 112 000 ÷ 8 = <b>1 764 000 байт</b>.</li></ol><div class="note">Ответ: <b>1764000</b>.</div></div></div></section>
+<section class="section" id="practice" style="background:#fff"><div class="wrap"><h2>Интерактивный тренажёр</h2><p class="lead">Подставь параметры и проверь вычисления прямо на сайте.</p><div class="two"><div class="calc"><h3>Калькулятор изображения</h3><label>Ширина (пиксели)</label><input id="width" type="number" min="1" value="800"><label>Высота (пиксели)</label><input id="height" type="number" min="1" value="600"><label>Глубина цвета (бит/пиксель)</label><input id="depth" type="number" min="1" value="24"><button onclick="imageCalc()">Рассчитать объём</button><div class="result" id="imageResult">Результат появится здесь</div></div><div class="calc"><h3>Калькулятор звука</h3><label>Частота дискретизации (Гц)</label><input id="freq" type="number" min="1" value="44100"><label>Разрядность (бит)</label><input id="bits" type="number" min="1" value="16"><label>Количество каналов</label><select id="channels"><option value="1">Моно — 1</option><option value="2" selected>Стерео — 2</option></select><label>Длительность (секунды)</label><input id="duration" type="number" min="1" value="10"><button onclick="soundCalc()">Рассчитать объём</button><div class="result" id="soundResult">Результат появится здесь</div></div></div>
+<div class="card" style="margin-top:22px"><h3>Проверь себя</h3><p>Изображение размером 100 × 100 пикселей кодируется 8 битами на пиксель. Каков его объём в байтах?</p><button class="quiz-option" onclick="answer(false,this)">800 байт</button><button class="quiz-option" onclick="answer(true,this)">10 000 байт</button><button class="quiz-option" onclick="answer(false,this)">80 000 байт</button><div id="quizFeedback" class="feedback"></div></div></div></section>
+<section class="section"><div class="wrap"><h2>Алгоритм решения</h2><div class="grid"><div class="card"><div class="num">1</div><h3>Определи тип</h3><p>Изображение или звук? Выбери подходящую формулу.</p></div><div class="card"><div class="num">2</div><h3>Приведи единицы</h3><p>кГц → Гц, минуты → секунды. Проверь число каналов.</p></div><div class="card"><div class="num">3</div><h3>Посчитай и проверь</h3><p>Вычисли объём в битах, переведи в нужные единицы и проверь ответ.</p></div></div><div class="note" style="margin-top:18px"><b>Частые ошибки:</b> забывают разделить биты на 8; путают моно и стерео; не переводят минуты в секунды; используют 1000 вместо 1024 при переводе байтов в Кбайты.</div></div></section>
+</main>
+<footer class="footer"><div class="wrap"><b>ИНФО·7</b> — учебный справочник для подготовки к ЕГЭ по информатике.<br>Материалы для самостоятельного обучения. Официальный источник: <a href="https://doc.fipi.ru/navigator-podgotovki/navigator-ege/2026/Inf_2_teoriya.pdf" target="_blank" rel="noopener">Навигатор ФИПИ — теоретические основы информатики</a>.</div></footer>
+<script>
+function validPositive(ids){return ids.every(id=>Number.isFinite(Number(document.getElementById(id).value))&&Number(document.getElementById(id).value)>0)}
+function imageCalc(){if(!validPositive(['width','height','depth'])){document.getElementById('imageResult').textContent='Введите положительные числа во все поля.';return}let bits=Number(width.value)*Number(height.value)*Number(depth.value),bytes=bits/8;imageResult.textContent=`${bits.toLocaleString('ru-RU')} бит = ${bytes.toLocaleString('ru-RU')} байт`}
+function soundCalc(){if(!validPositive(['freq','bits','duration'])){soundResult.textContent='Введите положительные числа во все поля.';return}let total=Number(freq.value)*Number(bits.value)*Number(channels.value)*Number(duration.value),bytes=total/8;soundResult.textContent=`${total.toLocaleString('ru-RU')} бит = ${bytes.toLocaleString('ru-RU')} байт`}
+function answer(correct,el){let f=document.getElementById('quizFeedback');if(correct){f.textContent='Верно! 100 × 100 × 8 = 80 000 бит; 80 000 ÷ 8 = 10 000 байт.';f.style.color='#16845b'}else{f.textContent='Пока неверно. Сначала найди биты: 100 × 100 × 8, затем раздели на 8.';f.style.color='#c04b43'}}
+</script></body></html>
